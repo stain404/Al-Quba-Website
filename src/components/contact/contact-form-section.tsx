@@ -21,6 +21,12 @@ const detailsByLocale = {
       href: 'tel:+971505762203',
     },
     {
+      icon: Phone,
+      label: 'Pravin Dhoble, Investor Advisor',
+      value: '+971 50 357 8758',
+      href: 'tel:+971503578758',
+    },
+    {
       icon: MessageCircle,
       label: 'WhatsApp',
       value: '+971 50 576 2203',
@@ -45,6 +51,12 @@ const detailsByLocale = {
       label: 'الاتصال',
       value: '+971 50 576 2203',
       href: 'tel:+971505762203',
+    },
+    {
+      icon: Phone,
+      label: 'برافين دوبلي، مستشار الاستثمار',
+      value: '+971 50 357 8758',
+      href: 'tel:+971503578758',
     },
     {
       icon: MessageCircle,

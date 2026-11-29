@@ -207,6 +207,13 @@ export function Footer() {
               >
                 +971 50 576 2203
               </a>
+              <a
+                href="tel:+971503578758"
+                dir="ltr"
+                className="text-body-sm text-text-inverse-muted transition-colors duration-150 hover:text-text-inverse"
+              >
+                +971 50 357 8758 ({t('investorAdvisor')})
+              </a>
             </div>
 
             <div className="flex flex-col gap-2">
