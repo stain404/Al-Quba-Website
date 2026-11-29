@@ -101,6 +101,19 @@ const organizationJsonLd = {
   areaServed: 'Global',
   email: 'inbox@alqubainvestment.com',
   telephone: '+971505762203',
+  contactPoint: [
+    {
+      '@type': 'ContactPoint',
+      contactType: 'customer service',
+      telephone: '+971505762203',
+    },
+    {
+      '@type': 'ContactPoint',
+      contactType: 'Investor Advisor',
+      name: 'Pravin Dhoble',
+      telephone: '+971503578758',
+    },
+  ],
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'Office 306, Al Mezan Tower, Al Qusais, Muhaisnah 4',
